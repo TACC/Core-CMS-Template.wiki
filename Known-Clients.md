@@ -1,1 +1,1 @@
-To see a list of repos generated from this template, search GitHub for [`in:readme "Core-CMS-Template Docs"`](https://github.com/search?q=in%3Areadme+%22Core-CMS-Template+Docs%22&type=repositories).
+Search GitHub for [repos with `"Core-CMS-Template Docs" in:readme`](https://github.com/search?q=in%3Areadme+%22Core-CMS-Template+Docs%22&type=repositories).
